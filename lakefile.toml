@@ -1,0 +1,10 @@
+name = "fmchaskell"
+version = "0.1.0"
+defaultTargets = ["fmchaskell"]
+
+[[lean_lib]]
+name = "Fmchaskell"
+
+[[lean_exe]]
+name = "fmchaskell"
+root = "Main"
